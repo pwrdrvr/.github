@@ -16,11 +16,8 @@
 
 ### PwrSuite
 
-**Five desktop apps for working alongside coding agents.** Each one is free and
-MIT-licensed, runs on the machine you are sitting at, and opens itself to your
-agents over a local MCP server, with you deciding what they are allowed to
-do. No account, no telemetry, no PwrDrvr server. macOS builds are signed
-and notarized and Windows builds are signed, all under PwrDrvr LLC.
+**Five free desktop apps for working alongside coding agents.** Open source,
+signed for Mac and Windows, and your agents can use every one of them.
 
 <sub>Measured 2026-12-03: about 1.5M lines of product code and 1.7M lines of tests across the five apps, and 6,378 merged pull requests.</sub>
 
@@ -32,10 +29,9 @@ and notarized and Windows builds are signed, all under PwrDrvr LLC.
     <td valign="top">
       <h4><img src="./assets/pwragent.png" width="20" alt="" align="top"> <a href="https://pwragent.ai">PwrAgent</a></h4>
       <b>Run coding agents by the dozen.</b><br>
-      Codex, Claude Code, Grok Build, Antigravity, Kimi Code and Qwen Code in one
-      desktop, each thread in its own Git worktree. Reviews, pull requests and CI
-      live in the thread, and Auto-fix sends the agent back when checks fail.
-      Federation puts every machine you own on one Star Map.<br>
+      Claude Code, Codex and four more agents in one window, each working on its
+      own copy of your repo. Review their work and ship the pull request without
+      leaving the thread.<br>
       <sub>macOS · Windows · Linux &nbsp;·&nbsp;
         <a href="https://pwragent.ai">site</a> ·
         <a href="https://docs.pwragent.ai">docs</a> ·
@@ -51,11 +47,10 @@ and notarized and Windows builds are signed, all under PwrDrvr LLC.
     <td valign="top">
       <h4><img src="./assets/pwrsnap.png" width="20" alt="" align="top"> <a href="https://pwrsnap.com">PwrSnap</a></h4>
       <b>Screen capture for the agent age.</b><br>
-      Capture, annotate and record into a library you can search. The video editor
-      finds the ums: on-device speech-to-text (macOS 26+) marks hesitations,
-      fillers and false starts to cut. Sizzle Reels turn captures into a narrated
-      video. AI is opt-in and rides models on your Mac or the agent CLI you already
-      pay for.<br>
+      Screenshots and recordings in one searchable library. The video editor
+      finds your ums (macOS 26+) and the stretches where nothing happens, so you
+      can cut them in one click. Sizzle Reels turn a few captures into a narrated
+      video.<br>
       <sub>macOS · Windows &nbsp;·&nbsp;
         <a href="https://pwrsnap.com">site</a> ·
         <a href="https://docs.pwrsnap.com">docs</a> ·
@@ -71,10 +66,9 @@ and notarized and Windows builds are signed, all under PwrDrvr LLC.
     <td valign="top">
       <h4><img src="./assets/pwrgit.png" width="20" alt="" align="top"> <a href="https://pwrgit.com">PwrGit</a></h4>
       <b>Git for people working alongside an agent.</b><br>
-      Every repository and worktree in one window, found for you. Worktrees share
-      disk as copy-on-write clones, Command+K finds any repo, branch or commit, and
-      forks and stacks are handled. Merges and rebases are your agent's job, by
-      design; your agent can look things up over MCP.<br>
+      Every repo and every branch you're working on, in one window. See what your
+      agent changed, find anything with Command+K, and keep each task in its own
+      folder; on a Mac those folders share disk space.<br>
       <sub>macOS · Windows · Linux &nbsp;·&nbsp;
         <a href="https://pwrgit.com">site</a> ·
         <a href="https://docs.pwrgit.com">docs</a> ·
@@ -90,10 +84,9 @@ and notarized and Windows builds are signed, all under PwrDrvr LLC.
     <td valign="top">
       <h4><img src="./assets/pwrroute.png" width="20" alt="" align="top"> <a href="https://pwrdrvr.com/pwrroute/">PwrRoute</a></h4>
       <b>Every link to the right browser.</b><br>
-      Becomes your default browser and sends each link to the browser and profile
-      your rules pick, handing it straight to a running Chrome or Edge with no
-      wait. Runs your Finicky config as it is. Rules test themselves, every link
-      has a trace, and an agent you approve can propose the rule you were missing.<br>
+      Work links open in your work browser, personal links in your personal one,
+      instantly. Set the rules once and forget them. Already use Finicky? Your
+      config works as is.<br>
       <sub>macOS · Windows · Linux &nbsp;·&nbsp;
         <a href="https://pwrdrvr.com/pwrroute/">site</a> ·
         <a href="https://github.com/pwrdrvr/PwrRoute">source</a> ·
@@ -108,10 +101,9 @@ and notarized and Windows builds are signed, all under PwrDrvr LLC.
     <td valign="top">
       <h4><img src="./assets/pwrdisk.png" width="20" alt="" align="top"> <a href="https://pwrdrvr.com/pwrdisk/">PwrDisk</a></h4>
       <b>See what is filling your disk. Get the space back safely.</b><br>
-      Your whole drive as one map, every folder drawn to its real size. Mark what
-      should go, review the list and watch the free space come back; nothing is
-      removed until you confirm. Scans 2.06 million files in 7.8–8.1 seconds on
-      an Apple M5 Max. Agents can scan, explain and mark over MCP, and you approve every removal.<br>
+      Your whole drive as one map, so you can see what is taking the space. Pick
+      what to remove, check the list, and watch the free space come back. Nothing
+      is deleted until you say so.<br>
       <sub>macOS · Windows · Linux &nbsp;·&nbsp;
         <a href="https://pwrdrvr.com/pwrdisk/">site</a> ·
         <a href="https://github.com/pwrdrvr/PwrDisk">source</a> ·
