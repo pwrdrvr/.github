@@ -18,8 +18,8 @@
 
 **Five desktop apps for working alongside coding agents.** Each one is free and
 MIT-licensed, runs on the machine you are sitting at, and opens itself to your
-agents over a local MCP server, with you approving what they are allowed to
-change. No account, no telemetry, no PwrDrvr server. macOS builds are signed
+agents over a local MCP server, with you deciding what they are allowed to
+do. No account, no telemetry, no PwrDrvr server. macOS builds are signed
 and notarized and Windows builds are signed, all under PwrDrvr LLC.
 
 <sub>Measured 2026-12-03: about 1.5M lines of product code and 1.7M lines of tests across the five apps, and 6,378 merged pull requests.</sub>
@@ -103,16 +103,17 @@ and notarized and Windows builds are signed, all under PwrDrvr LLC.
   </tr>
   <tr>
     <td width="40%" valign="top">
-      <a href="https://github.com/pwrdrvr/PwrDisk"><img src="./assets/shot-pwrdisk.webp" width="100%" alt="PwrDisk's treemap of a home folder: every folder drawn as a tile sized to its space and coloured by kind, with a side panel of things worth a look and the free-space meter."></a>
+      <a href="https://pwrdrvr.com/pwrdisk/"><img src="./assets/shot-pwrdisk.webp" width="100%" alt="PwrDisk's treemap of a home folder: every folder drawn as a tile sized to its space and coloured by kind, with a side panel of things worth a look and the free-space meter."></a>
     </td>
     <td valign="top">
-      <h4><img src="./assets/pwrdisk.png" width="20" alt="" align="top"> <a href="https://github.com/pwrdrvr/PwrDisk">PwrDisk</a></h4>
+      <h4><img src="./assets/pwrdisk.png" width="20" alt="" align="top"> <a href="https://pwrdrvr.com/pwrdisk/">PwrDisk</a></h4>
       <b>See what is filling your disk. Get the space back safely.</b><br>
       Your whole drive as one map, every folder drawn to its real size. Mark what
       should go, review the list and watch the free space come back; nothing is
       removed until you confirm. Reads 4 million files off an NTFS drive in about
       3.4 seconds. Agents can scan, explain and mark over MCP, and you approve every removal.<br>
       <sub>macOS · Windows · Linux &nbsp;·&nbsp;
+        <a href="https://pwrdrvr.com/pwrdisk/">site</a> ·
         <a href="https://github.com/pwrdrvr/PwrDisk">source</a> ·
         <a href="https://github.com/pwrdrvr/PwrDisk/blob/main/docs/guide.md">guide</a> ·
         <a href="https://github.com/pwrdrvr/PwrDisk/releases/latest">download</a>
