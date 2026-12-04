@@ -110,8 +110,8 @@ and notarized and Windows builds are signed, all under PwrDrvr LLC.
       <b>See what is filling your disk. Get the space back safely.</b><br>
       Your whole drive as one map, every folder drawn to its real size. Mark what
       should go, review the list and watch the free space come back; nothing is
-      removed until you confirm. Reads 4 million files off an NTFS drive in about
-      3.4 seconds. Agents can scan, explain and mark over MCP, and you approve every removal.<br>
+      removed until you confirm. Scans 2.06 million files in 7.8–8.1 seconds on
+      an Apple M5 Max. Agents can scan, explain and mark over MCP, and you approve every removal.<br>
       <sub>macOS · Windows · Linux &nbsp;·&nbsp;
         <a href="https://pwrdrvr.com/pwrdisk/">site</a> ·
         <a href="https://github.com/pwrdrvr/PwrDisk">source</a> ·
